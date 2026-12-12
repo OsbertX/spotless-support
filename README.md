@@ -1,16 +1,21 @@
 # SPOTLESS SUPPORT
 
-Official portfolio website for SPOTLESS SUPPORT, a Ghana-based digital services venture.
+Portfolio website for SPOTLESS SUPPORT, a Ghana-focused digital services brand.
 
-## Deploy
-This is a lightweight static website. GitHub Actions deploys the contents of the repository to GitHub Pages whenever changes are pushed to `main`.
+## Brand ecosystem
+- **SPOTLESS DATA** — mobile data bundle services.
+- **SPOTLESS CARD** — a digital subscriptions and payments concept in development.
+- **SPOTLESS SUPPORT** — the umbrella brand for customer support and technology-led services.
 
-After the first workflow run, the site will be available at:
+## Technology
+Lightweight responsive static website using HTML, CSS and vanilla JavaScript.
 
-`https://osbertx.github.io/spotless-support/`
+## Deployment
+GitHub Actions deploys the site to GitHub Pages when changes are pushed to `main`.
 
-If Pages is not enabled automatically, open **Settings → Pages** and set the build and deployment source to **GitHub Actions**.
+Expected address: https://osbertx.github.io/spotless-support/
 
-## Customise
-- Edit `index.html` to update the site content, styles and contact details.
-- Replace the placeholder contact email before publishing.
+If Pages is not configured, open **Settings → Pages** and choose **GitHub Actions** as the build and deployment source.
+
+## Maintenance
+Edit `index.html` to update content, styles and contact channels. Publish only verified official contact details and social links.
