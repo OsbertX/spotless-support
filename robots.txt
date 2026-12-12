@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://osbertx.github.io/spotless-support/sitemap.xml
